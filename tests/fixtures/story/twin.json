@@ -1,0 +1,29 @@
+{
+ "twin": {
+  "key": "founder",
+  "name": "The Startup Founder",
+  "blurb": "Ships first, polishes later. Short asks, lots of options, and a deadline on everything.",
+  "match": 91
+ },
+ "runner_up": {
+  "key": "editor",
+  "name": "The Ruthless Editor",
+  "match": 78
+ },
+ "shared": [
+  "prompts after 11 PM",
+  "asks for options",
+  "says \"make it shorter\""
+ ],
+ "features": {
+  "avg_words": 6.3,
+  "night_share": 0.62,
+  "question_share": 0.41,
+  "polite_share": 0.06,
+  "rewrite_share": 0.22,
+  "options_share": 0.08,
+  "code_share": 0.12,
+  "messages_per_chat": 3.6,
+  "topic_breadth": 0.7
+ }
+}

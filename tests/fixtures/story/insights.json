@@ -1,0 +1,26 @@
+{
+ "insights": [
+  "Set a 10 PM cutoff for new ideas. Use late nights to finish, not to start.",
+  "When Claude gives you options, pick one in the same chat and say why.",
+  "Give each project one chat per week with a clear next step."
+ ],
+ "goals": [
+  {
+   "goal": "Launch my candle shop",
+   "from": 62,
+   "to": 100,
+   "chats": 31,
+   "last": "2026-12-10",
+   "next_step": "Pick a launch date and write the three launch emails this week."
+  },
+  {
+   "goal": "Learn Spanish",
+   "from": 15,
+   "to": 100,
+   "chats": 4,
+   "last": "2026-02-14",
+   "next_step": "Restart with 10 minutes a day and one lesson chat every Sunday."
+  }
+ ],
+ "written_by": "claude"
+}

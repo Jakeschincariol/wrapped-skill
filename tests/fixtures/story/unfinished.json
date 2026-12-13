@@ -1,0 +1,61 @@
+{
+ "year": 2026,
+ "count": 2,
+ "projects": [
+  {
+   "name": "Budget app",
+   "first": "2026-01-06",
+   "last": "2026-02-02",
+   "chats": 6,
+   "done": 30,
+   "status": "quiet since Feb 2",
+   "terms": [
+    "budget",
+    "app",
+    "expenses"
+   ],
+   "chat_ids": [
+    "c-0005",
+    "c-0006",
+    "c-0007",
+    "c-0008",
+    "c-0009",
+    "c-0010"
+   ],
+   "titles": [
+    "Budget app idea",
+    "Budget app screens",
+    "Budget app categories",
+    "Budget app database",
+    "Budget app charts",
+    "Budget app login"
+   ]
+  },
+  {
+   "name": "Spanish lessons",
+   "first": "2026-01-10",
+   "last": "2026-02-14",
+   "chats": 4,
+   "done": 20,
+   "status": "quiet since Feb 14",
+   "terms": [
+    "spanish",
+    "verbs",
+    "lesson"
+   ],
+   "chat_ids": [
+    "c-0011",
+    "c-0012",
+    "c-0013",
+    "c-0014"
+   ],
+   "titles": [
+    "Learn Spanish plan",
+    "Spanish verbs lesson",
+    "Spanish lesson 3",
+    "Spanish vocabulary"
+   ]
+  }
+ ],
+ "named_by": "claude"
+}

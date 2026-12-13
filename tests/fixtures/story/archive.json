@@ -1,0 +1,50 @@
+{
+ "longest": {
+  "id": "c-0015",
+  "title": "Plan my Japan trip",
+  "messages": 118,
+  "your_messages": 59,
+  "words": 3012,
+  "days": 9,
+  "started": "2026-03-14",
+  "ended": "2026-03-22",
+  "active_minutes": 242
+ },
+ "by": {
+  "messages": "c-0015",
+  "words": "c-0015",
+  "days": "c-0015"
+ },
+ "top5": [
+  {
+   "id": "c-0015",
+   "title": "Plan my Japan trip",
+   "messages": 118,
+   "days": 9
+  },
+  {
+   "id": "c-0108",
+   "title": "Email to my landlord",
+   "messages": 12,
+   "days": 1
+  },
+  {
+   "id": "c-0058",
+   "title": "Explain this TypeScript error",
+   "messages": 12,
+   "days": 2
+  },
+  {
+   "id": "c-0016",
+   "title": "Candle shop pricing",
+   "messages": 12,
+   "days": 1
+  },
+  {
+   "id": "c-0046",
+   "title": "Fix React useEffect loop",
+   "messages": 12,
+   "days": 2
+  }
+ ]
+}

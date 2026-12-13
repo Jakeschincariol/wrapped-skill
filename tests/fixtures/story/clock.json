@@ -1,0 +1,53 @@
+{
+ "year": 2026,
+ "tz": "-05:00",
+ "by_hour": [
+  18,
+  8,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  0,
+  9,
+  19,
+  15,
+  14,
+  5,
+  7,
+  0,
+  7,
+  9,
+  0,
+  11,
+  10,
+  38,
+  68,
+  160
+ ],
+ "by_weekday": [
+  63,
+  50,
+  58,
+  58,
+  49,
+  66,
+  54
+ ],
+ "peak_hour": {
+  "hour": 23,
+  "label": "11 PM",
+  "range": "11:00 PM - 11:59 PM",
+  "messages": 160,
+  "share": 40.2
+ },
+ "clock": "11:47 PM",
+ "night": "Saturdays",
+ "type": "Night Owl",
+ "latest": {
+  "at_local": "2026-09-03 01:38",
+  "title": "Protein on a budget"
+ }
+}

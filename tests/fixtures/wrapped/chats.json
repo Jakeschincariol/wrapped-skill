@@ -1,0 +1,5116 @@
+{
+ "version": 1,
+ "year": 2026,
+ "imported_at": "2026-12-13T15:00:00Z",
+ "sources": {
+  "claude.ai": 110,
+  "claude-code": 2
+ },
+ "chats": [
+  {
+   "id": "c-0003",
+   "source": "claude.ai",
+   "title": "New year plans",
+   "project": null,
+   "created": "2025-12-31T03:10:00Z",
+   "updated": "2026-01-03T04:12:00Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2025-12-31T03:10:00Z",
+     "text": "What should my goals be for 2026?"
+    },
+    {
+     "role": "assistant",
+     "at": "2025-12-31T03:11:08Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-03T04:12:00Z",
+     "text": "Ok, I want to launch the candle shop and learn Spanish this year."
+    }
+   ]
+  },
+  {
+   "id": "c-0004",
+   "source": "claude.ai",
+   "title": "Morning routine ideas",
+   "project": null,
+   "created": "2026-01-03T14:14:00Z",
+   "updated": "2026-01-03T14:21:28Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-01-03T14:14:00Z",
+     "text": "Help me build a morning routine."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-03T14:15:17Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-03T14:20:17Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-03T14:21:28Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0070",
+   "source": "claude.ai",
+   "title": "Weekly workout plan",
+   "project": null,
+   "created": "2026-01-05T03:41:00Z",
+   "updated": "2026-01-05T03:59:13Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-01-05T03:41:00Z",
+     "text": "Build me a 4 day workout plan, I have dumbbells and a bench."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-05T03:42:05Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-05T03:47:05Z",
+     "text": "Thanks, that helps."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-05T03:47:44Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-05T03:49:44Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-05T03:50:18Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-05T03:56:18Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-05T03:56:51Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-05T03:58:51Z",
+     "text": "Can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-05T03:59:13Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0005",
+   "source": "claude.ai",
+   "title": "Budget app idea",
+   "project": null,
+   "created": "2026-01-07T04:00:00Z",
+   "updated": "2026-01-07T04:04:28Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-01-07T04:00:00Z",
+     "text": "I want to build a budget app that tracks my expenses by category."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-07T04:00:25Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-07T04:01:25Z",
+     "text": "Let's start with the data model for the budget app."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-07T04:02:16Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-07T04:03:16Z",
+     "text": "Give me 3 options for the stack."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-07T04:04:28Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    }
+   ]
+  },
+  {
+   "id": "c-0006",
+   "source": "claude.ai",
+   "title": "Budget app screens",
+   "project": null,
+   "created": "2026-01-10T04:31:00Z",
+   "updated": "2026-01-10T04:35:00Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-01-10T04:31:00Z",
+     "text": "Sketch the screens for the budget app: expenses, categories, monthly view."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-10T04:31:55Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-10T04:33:55Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-10T04:35:00Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0011",
+   "source": "claude.ai",
+   "title": "Learn Spanish plan",
+   "project": null,
+   "created": "2026-01-11T03:29:00Z",
+   "updated": "2026-01-11T03:36:27Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-01-11T03:29:00Z",
+     "text": "I'm going to learn Spanish this year, make me a 12 week plan."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-11T03:29:33Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-11T03:35:33Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-11T03:36:27Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0046",
+   "source": "claude.ai",
+   "title": "Fix React useEffect loop",
+   "project": null,
+   "created": "2026-01-13T04:47:00Z",
+   "updated": "2026-01-13T05:10:33Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-01-13T04:47:00Z",
+     "text": "My React component re-renders forever, here is the useEffect: useEffect(() => setCount(count + 1))"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-13T04:48:05Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-13T04:52:05Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-13T04:52:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-13T04:57:40Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-13T04:58:08Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-13T04:59:08Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-13T04:59:41Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-13T05:05:41Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-13T05:06:45Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-13T05:09:45Z",
+     "text": "Can you make this shorter? It's too long."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-13T05:10:33Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0007",
+   "source": "claude.ai",
+   "title": "Budget app categories",
+   "project": null,
+   "created": "2026-01-15T04:22:00Z",
+   "updated": "2026-01-15T04:23:00Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-01-15T04:22:00Z",
+     "text": "Which expense categories should the budget app have by default?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-15T04:23:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0102",
+   "source": "claude.ai",
+   "title": "Email to my landlord",
+   "project": null,
+   "created": "2026-01-16T01:09:00Z",
+   "updated": "2026-01-16T01:16:18Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-01-16T01:09:00Z",
+     "text": "Write a polite email to my landlord about the broken heater."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-16T01:10:03Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-01-16T01:16:03Z",
+     "text": "could you make this shorter please?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-16T01:16:18Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0012",
+   "source": "claude.ai",
+   "title": "Spanish verbs lesson",
+   "project": null,
+   "created": "2026-01-18T03:45:00Z",
+   "updated": "2026-01-18T03:46:02Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-01-18T03:45:00Z",
+     "text": "Teach me the Spanish verbs ser and estar with examples."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-18T03:46:02Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0008",
+   "source": "claude.ai",
+   "title": "Budget app database",
+   "project": null,
+   "created": "2026-01-22T04:32:00Z",
+   "updated": "2026-01-22T04:32:24Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-01-22T04:32:00Z",
+     "text": "Write the SQL tables for the budget app expenses."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-22T04:32:24Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0047",
+   "source": "claude.ai",
+   "title": "Python script to rename files",
+   "project": null,
+   "created": "2026-01-26T15:42:00Z",
+   "updated": "2026-01-26T15:42:39Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-01-26T15:42:00Z",
+     "text": "Write a python function that renames every file in a folder by date."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-26T15:42:39Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0071",
+   "source": "claude.ai",
+   "title": "High protein meal plan",
+   "project": null,
+   "created": "2026-01-27T04:19:00Z",
+   "updated": "2026-01-27T04:19:37Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-01-27T04:19:00Z",
+     "text": "Make a high protein meal plan around 2,200 calories."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-27T04:19:37Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0009",
+   "source": "claude.ai",
+   "title": "Budget app charts",
+   "project": null,
+   "created": "2026-01-28T04:21:00Z",
+   "updated": "2026-01-28T04:21:26Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-01-28T04:21:00Z",
+     "text": "How do I chart monthly expenses in the budget app?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-01-28T04:21:26Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0013",
+   "source": "claude.ai",
+   "title": "Spanish lesson 3",
+   "project": null,
+   "created": "2026-02-01T03:29:00Z",
+   "updated": "2026-02-01T03:30:09Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-02-01T03:29:00Z",
+     "text": "Spanish lesson: past tense verbs, quiz me."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-01T03:30:09Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0010",
+   "source": "claude.ai",
+   "title": "Budget app login",
+   "project": null,
+   "created": "2026-02-03T04:34:00Z",
+   "updated": "2026-02-03T04:34:52Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-02-03T04:34:00Z",
+     "text": "Add a login to the budget app. Is email magic link enough?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-03T04:34:52Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0048",
+   "source": "claude.ai",
+   "title": "Debug API error 401",
+   "project": null,
+   "created": "2026-02-10T03:08:00Z",
+   "updated": "2026-02-10T03:17:36Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-02-10T03:08:00Z",
+     "text": "Why does the API return error 401 when the token looks right?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-10T03:09:04Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-10T03:11:04Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-10T03:11:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-10T03:16:20Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-10T03:17:36Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0014",
+   "source": "claude.ai",
+   "title": "Spanish vocabulary",
+   "project": null,
+   "created": "2026-02-15T03:25:00Z",
+   "updated": "2026-02-15T03:26:18Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-02-15T03:25:00Z",
+     "text": "Give me 20 Spanish vocabulary words for restaurants."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-15T03:26:18Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0072",
+   "source": "claude.ai",
+   "title": "Squat form check",
+   "project": null,
+   "created": "2026-02-18T03:29:00Z",
+   "updated": "2026-02-18T03:34:31Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-02-18T03:29:00Z",
+     "text": "My squat hurts my knees, what am I doing wrong?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-18T03:29:36Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-18T03:31:36Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-18T03:31:57Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-18T03:33:57Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-18T03:34:31Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0016",
+   "source": "claude.ai",
+   "title": "Candle shop pricing",
+   "project": null,
+   "created": "2026-02-21T02:49:00Z",
+   "updated": "2026-02-21T03:12:31Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-02-21T02:49:00Z",
+     "text": "I run a small candle shop on the side, help me price the new 8 oz soy candle."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-21T02:50:18Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-21T02:54:18Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-21T02:54:37Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-21T02:57:37Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-21T02:58:32Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-21T03:02:32Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-21T03:02:59Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-21T03:06:59Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-21T03:08:19Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-21T03:11:19Z",
+     "text": "could you make this shorter please?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-21T03:12:31Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0103",
+   "source": "claude.ai",
+   "title": "Birthday gift ideas",
+   "project": null,
+   "created": "2026-02-21T03:04:00Z",
+   "updated": "2026-02-21T03:25:27Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-02-21T03:04:00Z",
+     "text": "Birthday gift ideas for my sister who likes hiking?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-21T03:05:04Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-21T03:08:04Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-21T03:09:15Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-21T03:13:15Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-21T03:14:08Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-21T03:17:08Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-21T03:18:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-21T03:24:20Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-21T03:25:27Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0049",
+   "source": "claude.ai",
+   "title": "Write a SQL query for orders",
+   "project": null,
+   "created": "2026-02-25T04:20:00Z",
+   "updated": "2026-02-25T04:31:26Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-02-25T04:20:00Z",
+     "text": "Write a SQL query that sums orders by month."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-25T04:20:33Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-25T04:22:33Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-25T04:22:51Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-25T04:23:51Z",
+     "text": "Thanks, that helps."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-25T04:25:11Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-25T04:31:11Z",
+     "text": "Can you make this shorter? It's too long."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-25T04:31:26Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0098",
+   "source": "claude.ai",
+   "title": "Tokyo food spots",
+   "project": null,
+   "created": "2026-02-26T04:47:00Z",
+   "updated": "2026-02-26T05:06:07Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-02-26T04:47:00Z",
+     "text": "Best food spots in Tokyo near Shibuya?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-26T04:47:15Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-26T04:51:15Z",
+     "text": "Thanks, that helps."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-26T04:51:41Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-26T04:57:41Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-26T04:58:59Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-02-26T05:04:59Z",
+     "text": "Can you make this shorter? It's too long."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-02-26T05:06:07Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0017",
+   "source": "claude.ai",
+   "title": "Wholesale pitch for candle shop",
+   "project": null,
+   "created": "2026-03-02T05:57:00Z",
+   "updated": "2026-03-02T06:08:04Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-03-02T05:57:00Z",
+     "text": "What should I say to a boutique about wholesale candles?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-02T05:58:18Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-02T06:01:18Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-02T06:01:45Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-02T06:03:45Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-02T06:04:52Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-02T06:06:52Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-02T06:08:04Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    }
+   ]
+  },
+  {
+   "id": "c-0099",
+   "source": "claude.ai",
+   "title": "Kyoto in two days",
+   "project": null,
+   "created": "2026-03-02T15:37:00Z",
+   "updated": "2026-03-02T15:54:56Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-03-02T15:37:00Z",
+     "text": "How do I see Kyoto in two days?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-02T15:37:17Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-02T15:43:17Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-02T15:44:04Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-02T15:46:04Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-02T15:46:33Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-02T15:50:33Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-02T15:51:19Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-02T15:54:19Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-02T15:54:56Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    }
+   ]
+  },
+  {
+   "id": "c-0100",
+   "source": "claude.ai",
+   "title": "Japan rail pass worth it",
+   "project": null,
+   "created": "2026-03-08T04:47:00Z",
+   "updated": "2026-03-08T05:07:30Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-03-08T04:47:00Z",
+     "text": "Is the Japan rail pass worth it for Tokyo, Kyoto and Osaka?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-08T04:48:13Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-08T04:53:13Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-08T04:53:40Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-08T04:55:40Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-08T04:56:55Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-08T04:58:55Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-08T05:00:14Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-08T05:06:14Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-08T05:07:30Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0050",
+   "source": "claude.ai",
+   "title": "Explain this TypeScript error",
+   "project": null,
+   "created": "2026-03-11T03:13:00Z",
+   "updated": "2026-03-11T03:13:34Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-03-11T03:13:00Z",
+     "text": "Explain this TypeScript error: Type 'string' is not assignable to type 'number'."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-11T03:13:34Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0073",
+   "source": "claude.ai",
+   "title": "Meal prep for the week",
+   "project": null,
+   "created": "2026-03-12T02:56:00Z",
+   "updated": "2026-03-12T03:11:26Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-03-12T02:56:00Z",
+     "text": "Plan a meal prep for the week with chicken and rice."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-12T02:56:26Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-12T03:00:26Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-12T03:01:33Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-12T03:03:33Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-12T03:04:29Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-12T03:06:29Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-12T03:07:49Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-12T03:08:49Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-12T03:10:04Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-12T03:11:04Z",
+     "text": "can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-12T03:11:26Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0101",
+   "source": "claude.ai",
+   "title": "Packing list for Japan",
+   "project": null,
+   "created": "2026-03-13T04:33:00Z",
+   "updated": "2026-03-13T04:37:01Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-03-13T04:33:00Z",
+     "text": "Make a packing list for Japan in late March."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-13T04:33:54Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-13T04:35:54Z",
+     "text": "can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-13T04:37:01Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0018",
+   "source": "claude.ai",
+   "title": "Soy wax suppliers",
+   "project": null,
+   "created": "2026-03-13T04:47:00Z",
+   "updated": "2026-03-13T04:47:25Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-03-13T04:47:00Z",
+     "text": "Give me 3 options for scent names for the fall candle line."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-13T04:47:25Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    }
+   ]
+  },
+  {
+   "id": "c-0015",
+   "source": "claude.ai",
+   "title": "Plan my Japan trip",
+   "project": null,
+   "created": "2026-03-15T04:05:00Z",
+   "updated": "2026-03-23T04:30:40Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-03-15T04:05:00Z",
+     "text": "Plan my Japan trip: 10 days, Tokyo, Kyoto, Osaka, late March.\n[file: japan-flights.pdf]"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-15T04:06:09Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-15T04:11:09Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-15T04:12:26Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-15T04:16:26Z",
+     "text": "Give me 3 options for Kyoto hotels."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-15T04:17:14Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-16T04:02:00Z",
+     "text": "Is the Japan rail pass worth it here?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-16T04:02:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-16T04:06:40Z",
+     "text": "Swap Osaka and Kyoto days."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-16T04:07:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-16T04:11:20Z",
+     "text": "Is the Japan rail pass worth it here?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-16T04:12:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-16T04:16:00Z",
+     "text": "Is the Japan rail pass worth it here?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-16T04:16:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-16T04:20:40Z",
+     "text": "Give me 3 options for dinner in Kyoto."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-16T04:21:20Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-16T04:25:20Z",
+     "text": "What about day 2 in Japan?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-16T04:26:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-16T04:30:00Z",
+     "text": "Is the Japan rail pass worth it here?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-16T04:30:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-17T04:02:00Z",
+     "text": "Add a food stop in Tokyo."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-17T04:02:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-17T04:06:40Z",
+     "text": "Give me 3 options for dinner in Kyoto."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-17T04:07:20Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-17T04:11:20Z",
+     "text": "Add a food stop in Tokyo."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-17T04:12:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-17T04:16:00Z",
+     "text": "Give me 3 options for dinner in Kyoto."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-17T04:16:40Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-17T04:20:40Z",
+     "text": "What about day 3 in Japan?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-17T04:21:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-17T04:25:20Z",
+     "text": "What's the budget so far?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-17T04:26:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-17T04:30:00Z",
+     "text": "Is the Japan rail pass worth it here?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-17T04:30:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-18T04:02:00Z",
+     "text": "What's the budget so far?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-18T04:02:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-18T04:06:40Z",
+     "text": "What about day 4 in Japan?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-18T04:07:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-18T04:11:20Z",
+     "text": "What's the budget so far?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-18T04:12:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-18T04:16:00Z",
+     "text": "Is the Japan rail pass worth it here?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-18T04:16:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-18T04:20:40Z",
+     "text": "Swap Osaka and Kyoto days."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-18T04:21:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-18T04:25:20Z",
+     "text": "Swap Osaka and Kyoto days."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-18T04:26:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-18T04:30:00Z",
+     "text": "Add a food stop in Tokyo."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-18T04:30:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-19T04:02:00Z",
+     "text": "Swap Osaka and Kyoto days."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-19T04:02:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-19T04:06:40Z",
+     "text": "Add a food stop in Tokyo."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-19T04:07:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-19T04:11:20Z",
+     "text": "Give me 3 options for dinner in Kyoto."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-19T04:12:00Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-19T04:16:00Z",
+     "text": "What about day 5 in Japan?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-19T04:16:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-19T04:20:40Z",
+     "text": "What's the budget so far?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-19T04:21:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-19T04:25:20Z",
+     "text": "What's the budget so far?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-19T04:26:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-19T04:30:00Z",
+     "text": "Swap Osaka and Kyoto days."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-19T04:30:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-20T04:02:00Z",
+     "text": "What's the budget so far?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-20T04:02:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-20T04:06:40Z",
+     "text": "Swap Osaka and Kyoto days."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-20T04:07:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-20T04:11:20Z",
+     "text": "What's the budget so far?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-20T04:12:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-20T04:16:00Z",
+     "text": "Is the Japan rail pass worth it here?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-20T04:16:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-20T04:20:40Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-20T04:21:20Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-20T04:25:20Z",
+     "text": "Is the Japan rail pass worth it here?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-20T04:26:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-20T04:30:00Z",
+     "text": "Swap Osaka and Kyoto days."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-20T04:30:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-21T04:02:00Z",
+     "text": "What's the budget so far?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-21T04:02:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-21T04:06:40Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-21T04:07:20Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-21T04:11:20Z",
+     "text": "Is the Japan rail pass worth it here?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-21T04:12:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-21T04:16:00Z",
+     "text": "Give me 3 options for dinner in Kyoto."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-21T04:16:40Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-21T04:20:40Z",
+     "text": "What's the budget so far?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-21T04:21:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-21T04:25:20Z",
+     "text": "Is the Japan rail pass worth it here?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-21T04:26:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-21T04:30:00Z",
+     "text": "What's the budget so far?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-21T04:30:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-22T04:02:00Z",
+     "text": "Swap Osaka and Kyoto days."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-22T04:02:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-22T04:06:40Z",
+     "text": "Give me 3 options for dinner in Kyoto."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-22T04:07:20Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-22T04:11:20Z",
+     "text": "Swap Osaka and Kyoto days."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-22T04:12:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-22T04:16:00Z",
+     "text": "Swap Osaka and Kyoto days."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-22T04:16:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-22T04:20:40Z",
+     "text": "Add a food stop in Tokyo."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-22T04:21:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-22T04:25:20Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-22T04:26:00Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-22T04:30:00Z",
+     "text": "Give me 3 options for dinner in Kyoto."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-22T04:30:40Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-23T04:02:00Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-23T04:02:40Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-23T04:06:40Z",
+     "text": "What about day 9 in Japan?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-23T04:07:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-23T04:11:20Z",
+     "text": "What about day 9 in Japan?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-23T04:12:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-23T04:16:00Z",
+     "text": "Add a food stop in Tokyo."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-23T04:16:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-23T04:20:40Z",
+     "text": "What's the budget so far?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-23T04:21:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-23T04:25:20Z",
+     "text": "Is the Japan rail pass worth it here?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-23T04:26:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-23T04:30:00Z",
+     "text": "Swap Osaka and Kyoto days."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-23T04:30:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0019",
+   "source": "claude.ai",
+   "title": "Candle scent names",
+   "project": null,
+   "created": "2026-03-23T01:48:00Z",
+   "updated": "2026-03-23T01:58:04Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-03-23T01:48:00Z",
+     "text": "Compare these soy wax suppliers for my candle shop."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-23T01:48:49Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-23T01:54:49Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-23T01:55:49Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-23T01:57:49Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-23T01:58:04Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0051",
+   "source": "claude.ai",
+   "title": "Speed up my Python loop",
+   "project": null,
+   "created": "2026-03-25T02:55:00Z",
+   "updated": "2026-03-25T03:16:50Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-03-25T02:55:00Z",
+     "text": "This python loop is slow, how do I speed it up?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-25T02:55:24Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-25T02:59:24Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-25T03:00:12Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-25T03:05:12Z",
+     "text": "Thanks, that helps."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-25T03:06:05Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-25T03:12:05Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-25T03:12:35Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-25T03:15:35Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-25T03:16:50Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0104",
+   "source": "claude.ai",
+   "title": "Explain compound interest",
+   "project": null,
+   "created": "2026-03-29T04:47:00Z",
+   "updated": "2026-03-29T04:56:52Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-03-29T04:47:00Z",
+     "text": "Explain compound interest like I'm 12."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-29T04:47:18Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-29T04:49:18Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-29T04:50:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-03-29T04:56:00Z",
+     "text": "Thanks, that helps."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-03-29T04:56:52Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0020",
+   "source": "claude.ai",
+   "title": "Candle shop holiday launch",
+   "project": null,
+   "created": "2026-04-01T22:34:00Z",
+   "updated": "2026-04-01T22:53:33Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-04-01T22:34:00Z",
+     "text": "Plan the holiday launch for the candle shop, I want to sell 300 candles."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-01T22:34:43Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-01T22:38:43Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-01T22:39:14Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-01T22:44:14Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-01T22:45:33Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-01T22:48:33Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-01T22:48:58Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-01T22:52:58Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-01T22:53:33Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0086",
+   "source": "claude.ai",
+   "title": "Hook for my video",
+   "project": null,
+   "created": "2026-04-02T04:47:00Z",
+   "updated": "2026-04-02T05:00:35Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-04-02T04:47:00Z",
+     "text": "Write a hook for my video about soy candles."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-02T04:47:38Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-02T04:51:38Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-02T04:52:17Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-02T04:53:17Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-02T04:54:32Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-02T04:59:32Z",
+     "text": "could you make this shorter please?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-02T05:00:35Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0074",
+   "source": "claude.ai",
+   "title": "Half marathon training",
+   "project": null,
+   "created": "2026-04-02T14:52:00Z",
+   "updated": "2026-04-02T14:59:24Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-04-02T14:52:00Z",
+     "text": "Give me a half marathon training plan for April."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-02T14:52:47Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-02T14:55:47Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-02T14:56:05Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-02T14:58:05Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-02T14:59:24Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0052",
+   "source": "claude.ai",
+   "title": "React form validation",
+   "project": null,
+   "created": "2026-04-09T02:53:00Z",
+   "updated": "2026-04-09T03:01:13Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-04-09T02:53:00Z",
+     "text": "How do I validate a React form without a library?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-09T02:54:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-09T03:00:00Z",
+     "text": "Can you make this shorter? It's too long."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-09T03:01:13Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0021",
+   "source": "claude.ai",
+   "title": "Wax melt bundle idea",
+   "project": null,
+   "created": "2026-04-11T17:33:00Z",
+   "updated": "2026-04-11T17:45:21Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-04-11T17:33:00Z",
+     "text": "Is a wax melt bundle a good idea for the shop?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-11T17:33:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-11T17:37:40Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-11T17:37:56Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-11T17:38:56Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-11T17:40:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-11T17:41:00Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-11T17:41:21Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-11T17:44:21Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-11T17:45:21Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0022",
+   "source": "claude.ai",
+   "title": "Candle shop product photos",
+   "project": null,
+   "created": "2026-04-22T02:43:00Z",
+   "updated": "2026-04-22T02:48:49Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-04-22T02:43:00Z",
+     "text": "Write product descriptions for the cedar and fig candle."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-22T02:43:53Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-22T02:47:53Z",
+     "text": "Can you make this shorter? It's too long."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-22T02:48:49Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0053",
+   "source": "claude.ai",
+   "title": "Git merge conflict help",
+   "project": null,
+   "created": "2026-04-22T16:05:00Z",
+   "updated": "2026-04-22T16:16:49Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-04-22T16:05:00Z",
+     "text": "I have a git merge conflict in package.json, what do I do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-22T16:06:18Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-22T16:09:18Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-22T16:10:06Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-22T16:16:06Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-22T16:16:49Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    }
+   ]
+  },
+  {
+   "id": "c-0087",
+   "source": "claude.ai",
+   "title": "Script for a 30 second reel",
+   "project": null,
+   "created": "2026-04-23T15:33:00Z",
+   "updated": "2026-04-23T15:50:29Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-04-23T15:33:00Z",
+     "text": "Write a 30 second reel script about my morning routine."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-23T15:34:14Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-23T15:36:14Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-23T15:37:06Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-23T15:39:06Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-23T15:40:01Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-23T15:43:01Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-23T15:44:11Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-04-23T15:50:11Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-23T15:50:29Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0075",
+   "source": "claude.ai",
+   "title": "Protein on a budget",
+   "project": null,
+   "created": "2026-04-25T03:27:00Z",
+   "updated": "2026-04-25T03:27:40Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-04-25T03:27:00Z",
+     "text": "Cheapest ways to hit 150 g of protein a day?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-04-25T03:27:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0023",
+   "source": "claude.ai",
+   "title": "Write candle descriptions",
+   "project": null,
+   "created": "2026-05-01T17:09:00Z",
+   "updated": "2026-05-01T17:25:46Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-05-01T17:09:00Z",
+     "text": "How many candles do I need for a craft fair booth?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-01T17:09:41Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-01T17:13:41Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-01T17:14:39Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-01T17:18:39Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-01T17:19:23Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-01T17:25:23Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-01T17:25:46Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0105",
+   "source": "claude.ai",
+   "title": "Rewrite my LinkedIn bio",
+   "project": null,
+   "created": "2026-05-04T04:06:00Z",
+   "updated": "2026-05-04T04:27:10Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-05-04T04:06:00Z",
+     "text": "Rewrite my LinkedIn bio, keep it short."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-04T04:06:44Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-04T04:10:44Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-04T04:11:15Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-04T04:16:15Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-04T04:17:12Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-04T04:23:12Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-04T04:24:17Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-04T04:26:17Z",
+     "text": "Can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-04T04:27:10Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0054",
+   "source": "claude.ai",
+   "title": "Fix React useEffect loop",
+   "project": null,
+   "created": "2026-05-07T02:20:00Z",
+   "updated": "2026-05-07T02:28:53Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-05-07T02:20:00Z",
+     "text": "My React component re-renders forever, here is the useEffect: useEffect(() => setCount(count + 1))"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-07T02:21:18Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-07T02:25:18Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-07T02:26:13Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-07T02:28:13Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-07T02:28:53Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0024",
+   "source": "claude.ai",
+   "title": "Candle shop email list",
+   "project": null,
+   "created": "2026-05-11T21:02:00Z",
+   "updated": "2026-05-11T21:13:59Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-05-11T21:02:00Z",
+     "text": "What margin should a handmade candle shop aim for?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-11T21:02:21Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-11T21:06:21Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-11T21:07:00Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-11T21:11:00Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-11T21:11:17Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-11T21:13:17Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-11T21:13:59Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0088",
+   "source": "claude.ai",
+   "title": "Rewrite this video script",
+   "project": null,
+   "created": "2026-05-17T02:51:00Z",
+   "updated": "2026-05-17T03:09:16Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-05-17T02:51:00Z",
+     "text": "Rewrite this video script so it sounds like me."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-17T02:51:42Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-17T02:56:42Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-17T02:57:06Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-17T03:02:06Z",
+     "text": "Thanks, that helps."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-17T03:02:42Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-17T03:06:42Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-17T03:07:48Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-17T03:08:48Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-17T03:09:16Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    }
+   ]
+  },
+  {
+   "id": "c-0076",
+   "source": "claude.ai",
+   "title": "Weekly workout plan",
+   "project": null,
+   "created": "2026-05-17T04:47:00Z",
+   "updated": "2026-05-17T05:00:53Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-05-17T04:47:00Z",
+     "text": "Build me a 4 day workout plan, I have dumbbells and a bench."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-17T04:47:35Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-17T04:52:35Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-17T04:53:44Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-17T04:59:44Z",
+     "text": "could you make this shorter please?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-17T05:00:53Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0055",
+   "source": "claude.ai",
+   "title": "Python script to rename files",
+   "project": null,
+   "created": "2026-05-21T16:22:00Z",
+   "updated": "2026-05-21T16:31:44Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-05-21T16:22:00Z",
+     "text": "Write a python function that renames every file in a folder by date."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-21T16:23:07Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-21T16:28:07Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-21T16:29:10Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-21T16:31:10Z",
+     "text": "Can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-21T16:31:44Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0025",
+   "source": "claude.ai",
+   "title": "Craft fair booth for candles",
+   "project": null,
+   "created": "2026-05-22T03:27:00Z",
+   "updated": "2026-05-22T03:33:50Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-05-22T03:27:00Z",
+     "text": "I run a small candle shop on the side, help me price the new 8 oz soy candle."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-22T03:28:08Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-22T03:29:08Z",
+     "text": "Thanks, that helps."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-22T03:30:12Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-05-22T03:33:12Z",
+     "text": "can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-05-22T03:33:50Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0026",
+   "source": "claude.ai",
+   "title": "Candle shop margins",
+   "project": null,
+   "created": "2026-06-02T02:49:00Z",
+   "updated": "2026-06-02T02:54:22Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-06-02T02:49:00Z",
+     "text": "What should I say to a boutique about wholesale candles?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-02T02:50:08Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-02T02:53:08Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-02T02:54:22Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0056",
+   "source": "claude.ai",
+   "title": "Debug API error 401",
+   "project": null,
+   "created": "2026-06-05T04:47:00Z",
+   "updated": "2026-06-05T05:01:53Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-06-05T04:47:00Z",
+     "text": "Why does the API return error 401 when the token looks right?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-05T04:47:30Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-05T04:50:30Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-05T04:51:19Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-05T04:55:19Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-05T04:56:07Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-05T04:58:07Z",
+     "text": "Thanks, that helps."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-05T04:58:56Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-05T05:00:56Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-05T05:01:53Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0112",
+   "source": "claude.ai",
+   "title": "Can you make this shorter? Here is my bio for the candle sh…",
+   "project": null,
+   "created": "2026-06-07T04:47:00Z",
+   "updated": "2026-06-07T04:48:07Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-06-07T04:47:00Z",
+     "text": "Can you make this shorter? Here is my bio for the candle shop about page."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-07T04:48:07Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0077",
+   "source": "claude.ai",
+   "title": "High protein meal plan",
+   "project": null,
+   "created": "2026-06-08T00:40:00Z",
+   "updated": "2026-06-08T00:49:09Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-06-08T00:40:00Z",
+     "text": "Make a high protein meal plan around 2,200 calories."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-08T00:41:11Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-08T00:46:11Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-08T00:47:27Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-08T00:48:27Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-08T00:49:09Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0106",
+   "source": "claude.ai",
+   "title": "What to cook tonight",
+   "project": null,
+   "created": "2026-06-08T19:28:00Z",
+   "updated": "2026-06-08T19:45:41Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-06-08T19:28:00Z",
+     "text": "What can I cook tonight with eggs, spinach and rice?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-08T19:28:46Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-08T19:30:46Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-08T19:32:06Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-08T19:35:06Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-08T19:35:25Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-08T19:41:25Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-08T19:42:05Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-08T19:45:05Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-08T19:45:41Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0089",
+   "source": "claude.ai",
+   "title": "YouTube intro script",
+   "project": null,
+   "created": "2026-06-09T04:51:00Z",
+   "updated": "2026-06-09T05:06:08Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-06-09T04:51:00Z",
+     "text": "Write a YouTube intro script, punchy, 15 seconds."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-09T04:51:36Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-09T04:56:36Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-09T04:57:25Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-09T05:00:25Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-09T05:00:50Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-09T05:03:50Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-09T05:04:26Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-09T05:05:26Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-09T05:06:08Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0027",
+   "source": "claude.ai",
+   "title": "Candle shop pricing",
+   "project": null,
+   "created": "2026-06-12T03:33:00Z",
+   "updated": "2026-06-12T03:37:47Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-06-12T03:33:00Z",
+     "text": "Give me 3 options for scent names for the fall candle line."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-12T03:33:50Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-12T03:34:50Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-12T03:35:32Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-12T03:37:32Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-12T03:37:47Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0057",
+   "source": "claude.ai",
+   "title": "Write a SQL query for orders",
+   "project": null,
+   "created": "2026-06-19T02:25:00Z",
+   "updated": "2026-06-19T02:45:55Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-06-19T02:25:00Z",
+     "text": "Write a SQL query that sums orders by month."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-19T02:26:06Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-19T02:27:06Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-19T02:28:03Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-19T02:34:03Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-19T02:35:10Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-19T02:38:10Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-19T02:38:37Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-19T02:44:37Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-19T02:45:55Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0028",
+   "source": "claude.ai",
+   "title": "Wholesale pitch for candle shop",
+   "project": null,
+   "created": "2026-06-21T16:54:00Z",
+   "updated": "2026-06-21T17:07:10Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-06-21T16:54:00Z",
+     "text": "Compare these soy wax suppliers for my candle shop."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-21T16:54:38Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-21T16:55:38Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-21T16:56:38Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-21T16:58:38Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-21T16:59:38Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-21T17:04:38Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-21T17:05:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-21T17:06:20Z",
+     "text": "Can you make this shorter? It's too long."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-21T17:07:10Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0078",
+   "source": "claude.ai",
+   "title": "Squat form check",
+   "project": null,
+   "created": "2026-06-29T16:22:00Z",
+   "updated": "2026-06-29T16:24:12Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-06-29T16:22:00Z",
+     "text": "My squat hurts my knees, what am I doing wrong?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-29T16:22:35Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-06-29T16:23:35Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-06-29T16:24:12Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    }
+   ]
+  },
+  {
+   "id": "c-0029",
+   "source": "claude.ai",
+   "title": "Soy wax suppliers",
+   "project": null,
+   "created": "2026-07-02T02:42:00Z",
+   "updated": "2026-07-02T02:55:19Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-07-02T02:42:00Z",
+     "text": "Plan the holiday launch for the candle shop, I want to sell 300 candles."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-02T02:42:31Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-02T02:43:31Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-02T02:44:19Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-02T02:45:19Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-02T02:46:29Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-02T02:48:29Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-02T02:48:57Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-02T02:54:57Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-02T02:55:19Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0090",
+   "source": "claude.ai",
+   "title": "Caption for my reel",
+   "project": null,
+   "created": "2026-07-02T04:47:00Z",
+   "updated": "2026-07-02T05:00:17Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-07-02T04:47:00Z",
+     "text": "Write a caption for my reel with a question at the end."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-02T04:48:14Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-02T04:53:14Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-02T04:53:33Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-02T04:55:33Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-02T04:56:49Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-02T04:57:49Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-02T04:58:41Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-02T04:59:41Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-02T05:00:17Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0058",
+   "source": "claude.ai",
+   "title": "Explain this TypeScript error",
+   "project": null,
+   "created": "2026-07-04T04:47:00Z",
+   "updated": "2026-07-04T05:11:24Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-07-04T04:47:00Z",
+     "text": "Explain this TypeScript error: Type 'string' is not assignable to type 'number'."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-04T04:48:06Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-04T04:54:06Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-04T04:54:43Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-04T04:55:43Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-04T04:56:32Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-04T05:01:32Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-04T05:02:19Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-04T05:04:19Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-04T05:05:16Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-04T05:10:16Z",
+     "text": "Can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-04T05:11:24Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0030",
+   "source": "claude.ai",
+   "title": "Candle scent names",
+   "project": null,
+   "created": "2026-07-11T05:32:00Z",
+   "updated": "2026-07-11T05:36:18Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-07-11T05:32:00Z",
+     "text": "Is a wax melt bundle a good idea for the shop?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-11T05:32:55Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-11T05:35:55Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-11T05:36:18Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0107",
+   "source": "claude.ai",
+   "title": "Summarize this article",
+   "project": null,
+   "created": "2026-07-15T02:03:00Z",
+   "updated": "2026-07-15T02:25:09Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-07-15T02:03:00Z",
+     "text": "Summarize this article in 5 bullet points."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-15T02:03:54Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-15T02:09:54Z",
+     "text": "Thanks, that helps."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-15T02:10:13Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-15T02:15:13Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-15T02:16:33Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-15T02:19:33Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-15T02:20:26Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-15T02:24:26Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-15T02:25:09Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0059",
+   "source": "claude.ai",
+   "title": "Speed up my Python loop",
+   "project": null,
+   "created": "2026-07-17T16:40:00Z",
+   "updated": "2026-07-17T16:53:49Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-07-17T16:40:00Z",
+     "text": "This python loop is slow, how do I speed it up?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-17T16:40:30Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-17T16:46:30Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-17T16:47:19Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-17T16:50:19Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-17T16:50:36Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-17T16:52:36Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-17T16:53:49Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0079",
+   "source": "claude.ai",
+   "title": "Meal prep for the week",
+   "project": null,
+   "created": "2026-07-22T00:41:00Z",
+   "updated": "2026-07-22T00:59:19Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-07-22T00:41:00Z",
+     "text": "Plan a meal prep for the week with chicken and rice."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-22T00:41:49Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-22T00:44:49Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-22T00:45:50Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-22T00:49:50Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-22T00:50:06Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-22T00:54:06Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-22T00:55:19Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-22T00:58:19Z",
+     "text": "Can you make this shorter? It's too long."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-22T00:59:19Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0031",
+   "source": "claude.ai",
+   "title": "Candle shop holiday launch",
+   "project": null,
+   "created": "2026-07-22T04:26:00Z",
+   "updated": "2026-07-22T04:34:47Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-07-22T04:26:00Z",
+     "text": "Write product descriptions for the cedar and fig candle."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-22T04:26:47Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-22T04:30:47Z",
+     "text": "Thanks, that helps."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-22T04:31:03Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-22T04:32:03Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-22T04:32:30Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-07-22T04:34:30Z",
+     "text": "Can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-22T04:34:47Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0091",
+   "source": "claude.ai",
+   "title": "Hook for my video",
+   "project": null,
+   "created": "2026-07-25T04:00:00Z",
+   "updated": "2026-07-25T04:00:51Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-07-25T04:00:00Z",
+     "text": "Write a hook for my video about soy candles."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-07-25T04:00:51Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0060",
+   "source": "claude.ai",
+   "title": "React form validation",
+   "project": null,
+   "created": "2026-08-01T03:35:00Z",
+   "updated": "2026-08-01T03:42:29Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-08-01T03:35:00Z",
+     "text": "How do I validate a React form without a library?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-01T03:35:39Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-01T03:40:39Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-01T03:40:55Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-01T03:41:55Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-01T03:42:29Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0032",
+   "source": "claude.ai",
+   "title": "Wax melt bundle idea",
+   "project": null,
+   "created": "2026-08-01T04:47:00Z",
+   "updated": "2026-08-01T04:47:59Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-08-01T04:47:00Z",
+     "text": "How many candles do I need for a craft fair booth?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-01T04:47:59Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0033",
+   "source": "claude.ai",
+   "title": "Candle shop product photos",
+   "project": null,
+   "created": "2026-08-10T14:02:00Z",
+   "updated": "2026-08-10T14:17:32Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-08-10T14:02:00Z",
+     "text": "What margin should a handmade candle shop aim for?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-10T14:03:06Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-10T14:06:06Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-10T14:06:48Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-10T14:11:48Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-10T14:13:02Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-10T14:17:02Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-10T14:17:32Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0080",
+   "source": "claude.ai",
+   "title": "Half marathon training",
+   "project": null,
+   "created": "2026-08-12T17:35:00Z",
+   "updated": "2026-08-12T17:39:56Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-08-12T17:35:00Z",
+     "text": "Give me a half marathon training plan for April."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-12T17:35:43Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-12T17:38:43Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-12T17:39:56Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    }
+   ]
+  },
+  {
+   "id": "c-0061",
+   "source": "claude.ai",
+   "title": "Git merge conflict help",
+   "project": null,
+   "created": "2026-08-16T01:10:00Z",
+   "updated": "2026-08-16T01:19:34Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-08-16T01:10:00Z",
+     "text": "I have a git merge conflict in package.json, what do I do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-16T01:10:54Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-16T01:11:54Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-16T01:13:02Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-16T01:19:02Z",
+     "text": "can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-16T01:19:34Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0092",
+   "source": "claude.ai",
+   "title": "Script for a 30 second reel",
+   "project": null,
+   "created": "2026-08-16T21:04:00Z",
+   "updated": "2026-08-16T21:10:21Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-08-16T21:04:00Z",
+     "text": "Write a 30 second reel script about my morning routine."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-16T21:04:36Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-16T21:09:36Z",
+     "text": "could you make this shorter please?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-16T21:10:21Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0108",
+   "source": "claude.ai",
+   "title": "Email to my landlord",
+   "project": null,
+   "created": "2026-08-20T03:22:00Z",
+   "updated": "2026-08-20T03:45:08Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-08-20T03:22:00Z",
+     "text": "Write a polite email to my landlord about the broken heater."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-20T03:23:04Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-20T03:28:04Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-20T03:28:47Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-20T03:29:47Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-20T03:30:55Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-20T03:35:55Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-20T03:37:04Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-20T03:41:04Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-20T03:42:05Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-20T03:44:05Z",
+     "text": "Can you make this shorter? It's too long."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-20T03:45:08Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0034",
+   "source": "claude.ai",
+   "title": "Write candle descriptions",
+   "project": null,
+   "created": "2026-08-21T03:52:00Z",
+   "updated": "2026-08-21T04:03:58Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-08-21T03:52:00Z",
+     "text": "I run a small candle shop on the side, help me price the new 8 oz soy candle."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-21T03:53:00Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-21T03:54:00Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-21T03:55:10Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-21T03:56:10Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-21T03:57:01Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-08-21T04:03:01Z",
+     "text": "Can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-21T04:03:58Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0062",
+   "source": "claude.ai",
+   "title": "Fix React useEffect loop",
+   "project": null,
+   "created": "2026-08-30T04:47:00Z",
+   "updated": "2026-08-30T04:48:08Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-08-30T04:47:00Z",
+     "text": "My React component re-renders forever, here is the useEffect: useEffect(() => setCount(count + 1))"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-30T04:48:08Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0035",
+   "source": "claude.ai",
+   "title": "Candle shop email list",
+   "project": null,
+   "created": "2026-08-31T03:26:00Z",
+   "updated": "2026-08-31T03:26:55Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-08-31T03:26:00Z",
+     "text": "What should I say to a boutique about wholesale candles?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-08-31T03:26:55Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0081",
+   "source": "claude.ai",
+   "title": "Protein on a budget",
+   "project": null,
+   "created": "2026-09-03T06:20:00Z",
+   "updated": "2026-09-03T06:39:45Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-09-03T06:20:00Z",
+     "text": "Cheapest ways to hit 150 g of protein a day?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-03T06:20:47Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-09-03T06:26:47Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-03T06:27:12Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-09-03T06:31:12Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-03T06:32:26Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-09-03T06:35:26Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-03T06:35:53Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-09-03T06:38:53Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-03T06:39:45Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0093",
+   "source": "claude.ai",
+   "title": "Rewrite this video script",
+   "project": null,
+   "created": "2026-09-09T02:14:00Z",
+   "updated": "2026-09-09T02:15:05Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-09-09T02:14:00Z",
+     "text": "Rewrite this video script so it sounds like me."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-09T02:15:05Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0036",
+   "source": "claude.ai",
+   "title": "Craft fair booth for candles",
+   "project": null,
+   "created": "2026-09-11T02:21:00Z",
+   "updated": "2026-09-11T02:21:40Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-09-11T02:21:00Z",
+     "text": "Give me 3 options for scent names for the fall candle line."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-11T02:21:40Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    }
+   ]
+  },
+  {
+   "id": "c-0063",
+   "source": "claude.ai",
+   "title": "Python script to rename files",
+   "project": null,
+   "created": "2026-09-12T15:14:00Z",
+   "updated": "2026-09-12T15:22:13Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-09-12T15:14:00Z",
+     "text": "Write a python function that renames every file in a folder by date."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-12T15:15:15Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-09-12T15:21:15Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-12T15:22:13Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0037",
+   "source": "claude.ai",
+   "title": "Candle shop margins",
+   "project": null,
+   "created": "2026-09-21T04:07:00Z",
+   "updated": "2026-09-21T04:09:01Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-09-21T04:07:00Z",
+     "text": "Compare these soy wax suppliers for my candle shop."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-21T04:07:30Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-09-21T04:08:30Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-21T04:09:01Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0109",
+   "source": "claude.ai",
+   "title": "Birthday gift ideas",
+   "project": null,
+   "created": "2026-09-25T04:13:00Z",
+   "updated": "2026-09-25T04:13:37Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-09-25T04:13:00Z",
+     "text": "Birthday gift ideas for my sister who likes hiking?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-25T04:13:37Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0082",
+   "source": "claude.ai",
+   "title": "Weekly workout plan",
+   "project": null,
+   "created": "2026-09-26T04:47:00Z",
+   "updated": "2026-09-26T04:53:40Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-09-26T04:47:00Z",
+     "text": "Build me a 4 day workout plan, I have dumbbells and a bench."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-26T04:48:12Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-09-26T04:53:12Z",
+     "text": "Can you make this shorter? It's too long."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-26T04:53:40Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0064",
+   "source": "claude.ai",
+   "title": "Debug API error 401",
+   "project": null,
+   "created": "2026-09-28T04:47:00Z",
+   "updated": "2026-09-28T05:00:49Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-09-28T04:47:00Z",
+     "text": "Why does the API return error 401 when the token looks right?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-28T04:47:56Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-09-28T04:50:56Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-28T04:51:15Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-09-28T04:57:15Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-28T04:58:32Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-09-28T05:00:32Z",
+     "text": "could you make this shorter please?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-09-28T05:00:49Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0038",
+   "source": "claude.ai",
+   "title": "Candle shop pricing",
+   "project": null,
+   "created": "2026-10-01T00:19:00Z",
+   "updated": "2026-10-01T00:27:57Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-10-01T00:19:00Z",
+     "text": "Plan the holiday launch for the candle shop, I want to sell 300 candles."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-01T00:19:18Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-01T00:23:18Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-01T00:23:49Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-01T00:26:49Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-01T00:27:57Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0094",
+   "source": "claude.ai",
+   "title": "YouTube intro script",
+   "project": null,
+   "created": "2026-10-02T04:47:00Z",
+   "updated": "2026-10-02T04:47:16Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-10-02T04:47:00Z",
+     "text": "Write a YouTube intro script, punchy, 15 seconds."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-02T04:47:16Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "cc-11111111-aaaa-4bbb-8ccc-000000000001",
+   "source": "claude-code",
+   "title": "Candle site product page",
+   "project": "candle-site",
+   "created": "2026-10-04T04:10:00Z",
+   "updated": "2026-10-04T04:14:50Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-10-04T04:10:00Z",
+     "text": "Build the product page for the candle shop site, one candle, add to cart."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-04T04:10:55Z",
+     "text": "Done. I changed the page and checked it on a phone-sized screen."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-04T04:13:55Z",
+     "text": "Can you make this shorter? The hero copy is too long."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-04T04:14:50Z",
+     "text": "Done. I changed the page and checked it on a phone-sized screen."
+    }
+   ]
+  },
+  {
+   "id": "c-0039",
+   "source": "claude.ai",
+   "title": "Wholesale pitch for candle shop",
+   "project": null,
+   "created": "2026-10-11T04:08:00Z",
+   "updated": "2026-10-11T04:24:34Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-10-11T04:08:00Z",
+     "text": "Is a wax melt bundle a good idea for the shop?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-11T04:08:38Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-11T04:13:38Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-11T04:13:56Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-11T04:19:56Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-11T04:21:01Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-11T04:24:01Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-11T04:24:34Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0065",
+   "source": "claude.ai",
+   "title": "Write a SQL query for orders",
+   "project": null,
+   "created": "2026-10-12T04:17:00Z",
+   "updated": "2026-10-12T04:29:08Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-10-12T04:17:00Z",
+     "text": "Write a SQL query that sums orders by month."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-12T04:18:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-12T04:24:20Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-12T04:25:26Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-12T04:28:26Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-12T04:29:08Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0083",
+   "source": "claude.ai",
+   "title": "High protein meal plan",
+   "project": null,
+   "created": "2026-10-18T04:57:00Z",
+   "updated": "2026-10-18T05:09:41Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-10-18T04:57:00Z",
+     "text": "Make a high protein meal plan around 2,200 calories."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-18T04:57:55Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-18T04:59:55Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-18T05:00:13Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-18T05:01:13Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-18T05:02:18Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-18T05:03:18Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-18T05:03:54Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-18T05:08:54Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-18T05:09:41Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0040",
+   "source": "claude.ai",
+   "title": "Soy wax suppliers",
+   "project": null,
+   "created": "2026-10-21T04:47:00Z",
+   "updated": "2026-10-21T04:53:04Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-10-21T04:47:00Z",
+     "text": "Write product descriptions for the cedar and fig candle."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-21T04:48:16Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-21T04:52:16Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-21T04:53:04Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0095",
+   "source": "claude.ai",
+   "title": "Caption for my reel",
+   "project": null,
+   "created": "2026-10-25T04:15:00Z",
+   "updated": "2026-10-25T04:38:40Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-10-25T04:15:00Z",
+     "text": "Write a caption for my reel with a question at the end."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-25T04:15:36Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-25T04:20:36Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-25T04:21:16Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-25T04:26:16Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-25T04:27:14Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-25T04:31:14Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-25T04:32:04Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-25T04:38:04Z",
+     "text": "Can you make this shorter? It's too long."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-25T04:38:40Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0066",
+   "source": "claude.ai",
+   "title": "Explain this TypeScript error",
+   "project": null,
+   "created": "2026-10-25T17:55:00Z",
+   "updated": "2026-10-25T17:55:23Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-10-25T17:55:00Z",
+     "text": "Explain this TypeScript error: Type 'string' is not assignable to type 'number'."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-25T17:55:23Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0041",
+   "source": "claude.ai",
+   "title": "Candle scent names",
+   "project": null,
+   "created": "2026-10-31T01:53:00Z",
+   "updated": "2026-10-31T01:58:56Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-10-31T01:53:00Z",
+     "text": "How many candles do I need for a craft fair booth?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-31T01:53:37Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-31T01:58:37Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-31T01:58:56Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0110",
+   "source": "claude.ai",
+   "title": "Explain compound interest",
+   "project": null,
+   "created": "2026-10-31T02:23:00Z",
+   "updated": "2026-10-31T02:35:30Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-10-31T02:23:00Z",
+     "text": "Explain compound interest like I'm 12."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-31T02:23:18Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-31T02:28:18Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-31T02:28:43Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-31T02:29:43Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-31T02:30:12Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-31T02:32:12Z",
+     "text": "Thanks, that helps."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-31T02:33:17Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-10-31T02:34:17Z",
+     "text": "Please add an example."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-10-31T02:35:30Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0084",
+   "source": "claude.ai",
+   "title": "Squat form check",
+   "project": null,
+   "created": "2026-11-08T15:04:00Z",
+   "updated": "2026-11-08T15:04:30Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-11-08T15:04:00Z",
+     "text": "My squat hurts my knees, what am I doing wrong?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-08T15:04:30Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0042",
+   "source": "claude.ai",
+   "title": "Candle shop holiday launch",
+   "project": null,
+   "created": "2026-11-09T15:20:00Z",
+   "updated": "2026-11-09T15:41:06Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-11-09T15:20:00Z",
+     "text": "What margin should a handmade candle shop aim for?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-09T15:20:22Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-09T15:26:22Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-09T15:26:38Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-09T15:32:38Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-09T15:33:24Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-09T15:37:24Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-09T15:37:46Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-09T15:39:46Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-09T15:41:06Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0067",
+   "source": "claude.ai",
+   "title": "Speed up my Python loop",
+   "project": null,
+   "created": "2026-11-10T04:32:00Z",
+   "updated": "2026-11-10T04:54:08Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-11-10T04:32:00Z",
+     "text": "This python loop is slow, how do I speed it up?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-10T04:32:56Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-10T04:36:56Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-10T04:37:51Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-10T04:43:51Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-10T04:44:49Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-10T04:47:49Z",
+     "text": "Actually, change the tone to casual."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-10T04:48:27Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-10T04:49:27Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-10T04:50:04Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-10T04:53:04Z",
+     "text": "Can you make this shorter? It's too long."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-10T04:54:08Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0096",
+   "source": "claude.ai",
+   "title": "Hook for my video",
+   "project": null,
+   "created": "2026-11-17T04:47:00Z",
+   "updated": "2026-11-17T04:47:24Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-11-17T04:47:00Z",
+     "text": "Write a hook for my video about soy candles."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-17T04:47:24Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0043",
+   "source": "claude.ai",
+   "title": "Wax melt bundle idea",
+   "project": null,
+   "created": "2026-11-19T18:21:00Z",
+   "updated": "2026-11-19T18:44:02Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-11-19T18:21:00Z",
+     "text": "I run a small candle shop on the side, help me price the new 8 oz soy candle."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-19T18:21:40Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-19T18:24:40Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-19T18:25:40Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-19T18:29:40Z",
+     "text": "What would you do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-19T18:30:53Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-19T18:35:53Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-19T18:37:08Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-19T18:43:08Z",
+     "text": "Can you make this shorter? It's too long."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-19T18:44:02Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "cc-11111111-aaaa-4bbb-8ccc-000000000002",
+   "source": "claude-code",
+   "title": "Fix the checkout button on the candle site, it does nothing…",
+   "project": "candle-site",
+   "created": "2026-11-21T03:40:00Z",
+   "updated": "2026-11-21T03:40:55Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-11-21T03:40:00Z",
+     "text": "Fix the checkout button on the candle site, it does nothing on mobile."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-21T03:40:55Z",
+     "text": "Done. I changed the page and checked it on a phone-sized screen."
+    }
+   ]
+  },
+  {
+   "id": "c-0068",
+   "source": "claude.ai",
+   "title": "React form validation",
+   "project": null,
+   "created": "2026-11-23T21:13:00Z",
+   "updated": "2026-11-23T21:13:18Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-11-23T21:13:00Z",
+     "text": "How do I validate a React form without a library?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-23T21:13:18Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0044",
+   "source": "claude.ai",
+   "title": "Candle shop product photos",
+   "project": null,
+   "created": "2026-11-30T03:31:00Z",
+   "updated": "2026-11-30T03:35:22Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-11-30T03:31:00Z",
+     "text": "What should I say to a boutique about wholesale candles?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-30T03:31:15Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-30T03:34:15Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-30T03:35:22Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0085",
+   "source": "claude.ai",
+   "title": "Meal prep for the week",
+   "project": null,
+   "created": "2026-11-30T22:15:00Z",
+   "updated": "2026-11-30T22:34:41Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-11-30T22:15:00Z",
+     "text": "Plan a meal prep for the week with chicken and rice."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-30T22:15:56Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-30T22:21:56Z",
+     "text": "can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-30T22:23:10Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-30T22:29:10Z",
+     "text": "Thanks, that helps."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-30T22:29:56Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-11-30T22:33:56Z",
+     "text": "Can you make it shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-11-30T22:34:41Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0111",
+   "source": "claude.ai",
+   "title": "Rewrite my LinkedIn bio",
+   "project": null,
+   "created": "2026-12-06T03:20:00Z",
+   "updated": "2026-12-06T03:30:53Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-12-06T03:20:00Z",
+     "text": "Rewrite my LinkedIn bio, keep it short."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-12-06T03:20:54Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-12-06T03:21:54Z",
+     "text": "Why?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-12-06T03:22:21Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-12-06T03:23:21Z",
+     "text": "ok perfect"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-12-06T03:24:19Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-12-06T03:30:19Z",
+     "text": "Can you make this shorter?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-12-06T03:30:53Z",
+     "text": "Here's a shorter version, cut to the key points: clear clear clear clear clear clear clear clear clear clear clear clear."
+    }
+   ]
+  },
+  {
+   "id": "c-0069",
+   "source": "claude.ai",
+   "title": "Git merge conflict help",
+   "project": null,
+   "created": "2026-12-09T03:54:00Z",
+   "updated": "2026-12-09T04:00:13Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-12-09T03:54:00Z",
+     "text": "I have a git merge conflict in package.json, what do I do?"
+    },
+    {
+     "role": "assistant",
+     "at": "2026-12-09T03:54:31Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-12-09T03:59:31Z",
+     "text": "Make it better."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-12-09T04:00:13Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0097",
+   "source": "claude.ai",
+   "title": "Script for a 30 second reel",
+   "project": null,
+   "created": "2026-12-09T19:49:00Z",
+   "updated": "2026-12-09T19:54:20Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-12-09T19:49:00Z",
+     "text": "Write a 30 second reel script about my morning routine."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-12-09T19:49:46Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    },
+    {
+     "role": "user",
+     "at": "2026-12-09T19:53:46Z",
+     "text": "Try again, less formal."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-12-09T19:54:20Z",
+     "text": "Sure. Here is a plan you can use. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for. It covers the steps, the timing and what to watch for."
+    }
+   ]
+  },
+  {
+   "id": "c-0045",
+   "source": "claude.ai",
+   "title": "Write candle descriptions",
+   "project": null,
+   "created": "2026-12-11T03:34:00Z",
+   "updated": "2026-12-11T03:37:15Z",
+   "messages": [
+    {
+     "role": "user",
+     "at": "2026-12-11T03:34:00Z",
+     "text": "Give me 3 options for scent names for the fall candle line."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-12-11T03:34:48Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    },
+    {
+     "role": "user",
+     "at": "2026-12-11T03:36:48Z",
+     "text": "Give me 3 options."
+    },
+    {
+     "role": "assistant",
+     "at": "2026-12-11T03:37:15Z",
+     "text": "Three options: 1) the simple one, 2) the bold one, 3) the safe one. I'd pick the first."
+    }
+   ]
+  }
+ ]
+}

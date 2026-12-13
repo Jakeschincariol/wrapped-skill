@@ -1,0 +1,2 @@
+{"type": "user", "sessionId": "22222222-aaaa-4bbb-8ccc-000000000003", "cwd": "/srv/content-app", "entrypoint": "sdk-cli", "permissionMode": "dontAsk", "timestamp": "2026-12-09T14:20:39.394Z", "message": {"role": "user", "content": "It is Wednesday. Draft today's brief."}}
+{"type": "assistant", "sessionId": "22222222-aaaa-4bbb-8ccc-000000000003", "cwd": "/srv/content-app", "entrypoint": "sdk-cli", "timestamp": "2026-12-09T14:21:00.000Z", "message": {"role": "assistant", "content": [{"type": "text", "text": "Brief drafted."}]}}

@@ -1,0 +1,112 @@
+{
+ "year": 2026,
+ "topics": [
+  {
+   "rank": 1,
+   "name": "Candle side business",
+   "terms": [
+    "candle",
+    "shop",
+    "wholesale"
+   ],
+   "chats": 31,
+   "share": 27.7,
+   "examples": [
+    "Candle shop pricing",
+    "Wholesale pitch for candle shop",
+    "Candle site product page"
+   ],
+   "chat_ids": [
+    "c-0016",
+    "c-0017",
+    "cc-11111111-aaaa-4bbb-8ccc-000000000001"
+   ]
+  },
+  {
+   "rank": 2,
+   "name": "Coding",
+   "terms": [
+    "react",
+    "python",
+    "error"
+   ],
+   "chats": 24,
+   "share": 21.4,
+   "examples": [
+    "Fix React useEffect loop",
+    "Python script to rename files",
+    "Debug API error 401"
+   ],
+   "chat_ids": [
+    "c-0046",
+    "c-0047",
+    "c-0048"
+   ]
+  },
+  {
+   "rank": 3,
+   "name": "Fitness",
+   "terms": [
+    "workout",
+    "protein",
+    "plan"
+   ],
+   "chats": 16,
+   "share": 14.3,
+   "examples": [
+    "Weekly workout plan",
+    "High protein meal plan",
+    "Squat form check"
+   ],
+   "chat_ids": [
+    "c-0070",
+    "c-0071",
+    "c-0072"
+   ]
+  },
+  {
+   "rank": 4,
+   "name": "Video scripts",
+   "terms": [
+    "script",
+    "reel",
+    "hook"
+   ],
+   "chats": 12,
+   "share": 10.7,
+   "examples": [
+    "Hook for my video",
+    "Script for a 30 second reel",
+    "Caption for my reel"
+   ],
+   "chat_ids": [
+    "c-0086",
+    "c-0087",
+    "c-0090"
+   ]
+  },
+  {
+   "rank": 5,
+   "name": "Japan trip",
+   "terms": [
+    "japan",
+    "kyoto",
+    "tokyo"
+   ],
+   "chats": 5,
+   "share": 4.5,
+   "examples": [
+    "Plan my Japan trip",
+    "Tokyo food spots",
+    "Kyoto in two days"
+   ],
+   "chat_ids": [
+    "c-0015",
+    "c-0098",
+    "c-0099"
+   ]
+  }
+ ],
+ "named_by": "claude",
+ "other_chats": 24
+}

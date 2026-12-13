@@ -1,0 +1,33 @@
+{
+ "type": "The Midnight Builder",
+ "line": "You start big things at 11 PM and keep going.",
+ "habits": [
+  {
+   "text": "You think out loud in short bursts, then ask Claude to tighten it.",
+   "evidence": "87 times you asked for a shorter version."
+  },
+  {
+   "text": "Your best work happens after dark.",
+   "evidence": "40% of your messages came between 11 PM and midnight."
+  },
+  {
+   "text": "You come back to the same project night after night.",
+   "evidence": "Your Japan trip chat ran 9 nights in a row."
+  }
+ ],
+ "blind_spots": [
+  {
+   "text": "You start more than you finish.",
+   "evidence": "A budget app and Spanish lessons both went quiet by February."
+  },
+  {
+   "text": "You ask for options, then rarely pick one out loud.",
+   "evidence": "\"Give me 3 options\" shows up all year, \"let's go with\" almost never."
+  }
+ ],
+ "top_question": {
+  "text": "Can you make this shorter?",
+  "times": 87
+ },
+ "written_by": "claude"
+}

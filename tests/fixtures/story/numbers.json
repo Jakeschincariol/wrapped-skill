@@ -1,0 +1,47 @@
+{
+ "year": 2026,
+ "tz": "-05:00",
+ "chats": 112,
+ "messages": 795,
+ "your_messages": 398,
+ "claude_messages": 397,
+ "words_typed": 2508,
+ "words_read": 16940,
+ "days_active": 116,
+ "longest_streak": {
+  "days": 9,
+  "from": "2026-03-14",
+  "to": "2026-03-22"
+ },
+ "first_chat": {
+  "date": "2026-01-03",
+  "title": "Morning routine ideas"
+ },
+ "busiest_day": {
+  "date": "2026-02-20",
+  "messages": 22
+ },
+ "busiest_month": {
+  "month": "2026-01",
+  "label": "January",
+  "chats": 14
+ },
+ "by_month": [
+  14,
+  8,
+  11,
+  9,
+  8,
+  10,
+  11,
+  8,
+  9,
+  10,
+  9,
+  4
+ ],
+ "sources": {
+  "claude.ai": 110,
+  "claude-code": 2
+ }
+}

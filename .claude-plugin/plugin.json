@@ -1,0 +1,20 @@
+{
+  "name": "wrapped-skill",
+  "description": "Claude Wrapped: your whole year of Claude chats as a story. Top topics, peak hour, prompting twin, personality.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "homepage": "https://github.com/Jakeschincariol/wrapped-skill",
+  "repository": "https://github.com/Jakeschincariol/wrapped-skill",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-skills",
+    "wrapped",
+    "year-in-review",
+    "personality"
+  ],
+  "skills": "./"
+}

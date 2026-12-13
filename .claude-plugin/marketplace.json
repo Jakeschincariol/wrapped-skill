@@ -1,0 +1,18 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "wrapped-skill",
+  "description": "The Wrapped skill pack for Claude",
+  "owner": {
+    "name": "Jake Schincariol",
+    "url": "https://opusjake.ai"
+  },
+  "plugins": [
+    {
+      "name": "wrapped-skill",
+      "description": "Eleven Claude skills that turn your year of Claude chats into a Wrapped story: your numbers, top five topics, peak hour, prompting twin, longest chat, the projects you never finished, your personality (habits, blind spots, the question you ask most), insights for next year, a swipeable story and cards to share. Runs on your own export, on your machine.",
+      "source": "./",
+      "category": "productivity",
+      "homepage": "https://github.com/Jakeschincariol/wrapped-skill"
+    }
+  ]
+}
